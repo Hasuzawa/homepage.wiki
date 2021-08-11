@@ -9,5 +9,10 @@ The structural overview of the website as React components.
   - Content
     - |Introduction | WorkExperience | Projects | Skill | Contact |
       |-------------|----------------|----------|-------|---------|
+      |Greeting|*jobs|*projects|Programming Languagues|GitHub|
+      |Values|||Web Development||
+      |About me|||Technology||
+      |Employment Status|||Languages||
+
   - Footer
-    - 
+    - navigation button * 5
