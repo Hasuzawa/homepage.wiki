@@ -2,7 +2,8 @@ The structural overview of the website as React components.
 - App
   - Banner
   - Header
-    - Button * 5
+    - (Tab menu)
+      - Button * 5
     - (DropdownMenu)
     - toTheTopButton
     - fold banner button
